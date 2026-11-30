@@ -14,4 +14,5 @@ Vol-scaled washout sniper untuk BTC race 24 jam. Menunggu penurunan tajam terhad
 
 ## Grade-local
 
-- Status: belum di-grade
+- Rev1 (commit c25642de): net PnL +$6.724892, 4 trades, win rate 100%, max drawdown 0,43%, 0 rejected, fee $0,374766, guardrails met, L1 regrade reproduced byte for byte, action_log 6c5df1e1
+- Status: LOLOS gate (PnL > $0, >=1 trade, DD <= 25%)
